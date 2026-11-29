@@ -17,10 +17,10 @@ test_cases:
     18DAF10E03415B5E
     18DAF10103415B5E
 - expected_values:
-    BAT_SOC: 21.96078
+    BAT_SOC: 18.43137
   response: |-
-    18DAF10E03415B38
-    18DAF10103415B38
+    18DAF10E03415B2F
+    18DAF10103415B2F
 - expected_values:
     BAT_SOC: 85.4902
   response: |-
