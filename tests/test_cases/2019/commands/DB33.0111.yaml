@@ -25,9 +25,9 @@ test_cases:
     TP: 18.82353
   response: |-
     18DAF10103411130
-    18DAF10E03411130
-    18DAF10203411130
     18DAF10603411130
+    18DAF10203411130
+    18DAF10E03411130
 - expected_values:
     TP: 50.98039
   response: |-
